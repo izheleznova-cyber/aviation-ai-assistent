@@ -1,0 +1,66 @@
+GRAPH REQUIREMENTS FOR TANGENT GALVANOMETER LAB
+
+CRITICAL ELEMENTS (MUST INCLUDE):
+
+1. Error Bars (Confidence Intervals)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   • Vertical bars: ±Δtan(φ)
+   • Horizontal bars: ±ΔI
+   • Show as perpendicular caps at ends
+   • Label: "± confidence interval, α=0.95"
+   
+2. Data Points
+   ━━━━━━━━━━━━
+   • Marker size: 4-5 pt
+   • Style: filled circle or cross
+   • Color: black or blue
+   
+3. Regression Line
+   ━━━━━━━━━━━━━━━
+   • Style: solid line
+   • Color: red or dark blue
+   • Show equation: y = mx + b
+   • Show R² value
+   
+4. Axes
+   ━━━━━
+   X: "Electric Current I [A]"
+   Y: "Tangent of Deflection Angle tan(φ)"
+   
+   • Include units in square brackets
+   • Use appropriate scale (don't compress)
+   • Add grid lines (light gray)
+
+5. Error Calculation Example
+   ━━━━━━━━━━━━━━━━━━━━━━━━
+   
+   For current measurement: I = 0.05 ± 0.005 A
+   For angle measurement: φ = 38.5° ± 0.5°
+   
+   Error propagation:
+   Δtan(φ) = |sec²(φ)| × Δφ
+           = (1/cos²(38.5°)) × (0.5° × π/180)
+           ≈ 1.64 × 0.0087 ≈ 0.014
+   
+   Show these error bars on graph!
+
+6. Quality Assessment
+   ━━━━━━━━━━━━━━━━━
+   
+   Excellent: All points within error bars of line
+   Good: 80-90% points within error bars
+   Acceptable: Linear trend visible, R² > 0.95
+   
+   For THIS experiment:
+   Expected slope: k ≈ 8.5 A⁻¹
+   Expected R²: > 0.99
+
+COMMON MISTAKES TO AVOID:
+❌ No error bars
+❌ Error bars too small/large
+❌ Points too small to see
+❌ Axes without units
+❌ Compressed scale
+❌ No regression line
+❌ Hand-drawn line not straight
+❌ Illegible labels

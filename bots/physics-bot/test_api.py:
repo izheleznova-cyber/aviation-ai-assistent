@@ -1,0 +1,17 @@
+from qwen_client import check_lab_report
+from PIL import Image
+import io
+
+# Создаём тестовое изображение
+img = Image.new('RGB', (100, 100), color='red')
+img_bytes = io.BytesIO()
+img.save(img_bytes, format='JPEG')
+img_bytes.seek(0)
+
+result = check_lab_report(
+    photos=[img_bytes.getvalue()],
+    prompt="Опиши что ты видишь"
+)
+
+print(f"✅ Успех: {result['success']}")
+print(f"📝 Ответ: {result['text'][:100]}")

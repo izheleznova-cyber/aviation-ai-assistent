@@ -1,0 +1,37 @@
+CAPILLARY ACTION LAB REPORT
+
+1. OBJECTIVE
+   [State what you're investigating]
+
+2. THEORY
+   - Jurin's law equation
+   - Explanation of capillary action
+   - Surface tension concept
+   - All variables defined
+
+3. EQUIPMENT
+   - Capillary tubes: [list diameters]
+   - Liquid: [type]
+   - Measuring instruments: [list]
+   - Temperature: [value]
+
+4. MEASUREMENTS
+   For EACH tube:
+   - Diameter: ___ mm
+   - Height: ___ ± ___ mm
+   
+5. CALCULATIONS
+   - Show h vs 1/d relationship
+   - Calculate surface tension
+   - Error analysis
+
+6. RESULTS
+   - Graph h vs 1/d (if required)
+   - Final surface tension value
+   - Comparison with theory
+   - Percentage error
+
+7. CONCLUSION
+   - Was Jurin's law verified?
+   - How accurate is your result?
+   - Sources of error

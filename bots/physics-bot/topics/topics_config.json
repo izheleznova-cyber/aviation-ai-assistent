@@ -1,0 +1,18 @@
+{
+  "tangent_galvanometer": {
+    "name": "Tangent Galvanometer - Earth's Magnetic Field",
+    "keywords": [
+      "tangent galvanometer", "magnetic field", "Earth", "Biot-Savart",
+      "coil", "deflection angle", "horizontal component", "μT"
+    ],
+    "required_sections": ["objective", "theory", "equipment", "measurements", "calculations", "graph", "conclusion"]
+  },
+  "capillary": {
+    "name": "Capillary Action & Surface Tension",
+    "keywords": [
+      "capillary", "surface tension", "Jurin", "tube diameter",
+      "liquid height", "contact angle", "γ"
+    ],
+    "required_sections": ["objective", "theory", "equipment", "measurements", "calculations", "graph", "conclusion"]
+  }
+}

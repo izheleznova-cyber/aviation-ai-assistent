@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+openai==1.3.0  # или что вы используете для Qwen
+python-dotenv==1.0.0
+sqlite3
+json5
