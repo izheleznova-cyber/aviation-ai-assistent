@@ -1,0 +1,13 @@
+# общий ключ OpenAI
+
+# мультимодальный ассистент 
+TELEGRAM_BOT_TOKEN=8778908287:AAHxE6DaYwqAuofV4gsp5-5FSxtC75UoLII
+
+# чисто голосовой ассистент 
+TELEGRAM_BOT_TOKEN=8778908287:AAHxE6DaYwqAuofV4gsp5-5FSxtC75UoLII
+
+# генератор изображений 
+TELEGRAM_BOT_TOKEN=8778908287:AAHxE6DaYwqAuofV4gsp5-5FSxtC75UoLII
+
+# бот для студентов 
+TELEGRAM_BOT_TOKEN=8778908287:AAHxE6DaYwqAuofV4gsp5-5FSxtC75UoLII
