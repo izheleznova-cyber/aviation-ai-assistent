@@ -74,6 +74,7 @@ ALLOWED_USERS = {
     5258785156 , #Кумарбек Мухаммедәлі
     2042999729,  #Irina  
     917908877,   # adil.edil
+    1803146021, # Бычков Данил
 
    }
 # Логирование
@@ -658,5 +659,8 @@ def handle_photo(message: Message) -> None:
 
 if __name__ == "__main__":
     logger.info("🚀 NoPainNoGane запущен!")
-    bot.infinity_polling()
+    bot.infinity_polling(
+    timeout=90,              # ждать ответ до 90 сек
+    long_polling_timeout=90  # макс. время для long polling (разрешено Телеграмом)
+)
 # ========== ЗАПУСК ==========
